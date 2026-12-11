@@ -180,6 +180,25 @@ $("#lbClose").addEventListener("click", closeLb);
 lightbox.addEventListener("click", (e) => { if (e.target === lightbox) closeLb(); });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeLb(); });
 
+/* Destellos aleatorios SIEMPRE sobre el aro dorado (radio 49% del logo) */
+const sparkles = $$(".sparkle");
+function popSparkle(el) {
+  const a = Math.random() * Math.PI * 2;
+  el.style.left = (50 + 49 * Math.cos(a)) + "%";
+  el.style.top = (50 + 49 * Math.sin(a)) + "%";
+  el.classList.remove("on");
+  void el.offsetWidth; // reiniciar la animación
+  el.classList.add("on");
+}
+if (sparkles.length && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  sparkles.forEach(popSparkle);
+  setInterval(() => {
+    const shuffled = [...sparkles].sort(() => Math.random() - 0.5);
+    const n = Math.random() < 0.35 ? 2 : 1; // a veces aparecen dos a la vez
+    shuffled.slice(0, n).forEach(popSparkle);
+  }, 1700);
+}
+
 const io = new IntersectionObserver((entries) => {
   entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("visible"); io.unobserve(en.target); } });
 }, { threshold: 0.12 });
