@@ -129,6 +129,7 @@ a{color:inherit}
 /* Footer */
 .site-footer{background:var(--ink);color:#EDE6D6;padding:2.6rem 1.2rem 2rem;display:flex;flex-wrap:wrap;gap:2rem;align-items:center;justify-content:space-between}
 .footer-brand{display:flex;gap:1rem;align-items:center}
+.footer-brand img{border-radius:50%;background:#fff;border:3px solid var(--gold);object-fit:cover}
 .footer-brand img{border-radius:50%;background:#fff}
 .footer-brand p{margin:0;color:#B9B0A0}
 .site-footer nav{display:flex;gap:1.2rem;flex-wrap:wrap}
