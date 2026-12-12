@@ -4,3 +4,6 @@ QA/
 estres/
 # Fuente original del logo (el sitio usa assets/logo.webp)
 images.jpeg
+# Bitácora y manifiesto internos (respaldo local/externo, no publicar)
+BITACORA.md
+MANIFEST.sha256
