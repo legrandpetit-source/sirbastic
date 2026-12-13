@@ -1,0 +1,32 @@
+  *{box-sizing:border-box}
+  body{font-family:system-ui,sans-serif;background:#F6F1E8;color:#171717;margin:0;padding:2rem 1rem}
+  main{max-width:720px;margin:0 auto;background:#fff;border-radius:18px;padding:2rem;box-shadow:0 18px 40px rgba(23,23,23,.10)}
+  h1{font-family:Georgia,serif;margin:.2rem 0 .4rem}
+  h2{font-family:Georgia,serif;margin:2rem 0 .3rem;font-size:1.35rem;border-top:2px solid #EFE7D8;padding-top:1.4rem}
+  p.note{color:#6B6250;font-size:.92rem}
+  label{display:block;font-weight:700;margin:1rem 0 .3rem}
+  input,textarea,select{width:100%;padding:.7rem .9rem;border:1.5px solid #D8CDB6;border-radius:10px;font:inherit;background:#FBF8F1}
+  button{background:#171717;color:#fff;border:0;border-radius:999px;padding:.75rem 1.4rem;font-weight:800;cursor:pointer;margin-top:1.2rem}
+  button.secondary{background:#fff;color:#171717;border:2px solid #171717}
+  button.wa{background:#25D366;color:#0B3D20}
+  button.small{padding:.45rem .9rem;margin-top:.6rem;font-size:.88rem}
+  button.danger{background:#fff;color:#B42318;border:2px solid #B42318}
+  a{color:#A97F3D;font-weight:700}
+  .ok{color:#14663C;font-weight:800}
+  .err{color:#B42318;font-weight:700}
+  .gate{background:#FBF3E2;border:1.5px solid #E7D9B8;border-radius:14px;padding:1.1rem 1.3rem 1.4rem}
+  .gate h2{border:0;padding:0;margin-top:.2rem}
+  .sim{background:#0B2B1B;color:#D9FBE8;border-radius:12px;padding:.8rem 1rem;margin-top:1rem;font-size:.92rem}
+  .sim strong{color:#7CFFB2}
+  .hidden{display:none!important}
+  .code-row{display:flex;gap:.6rem;align-items:flex-end}
+  .code-row input{flex:1}
+  .pass-row{display:flex;gap:.5rem;align-items:stretch}
+  .pass-row input{flex:1}
+  button.eye-btn{margin-top:0;padding:.55rem .8rem;background:#fff;color:#171717;border:2px solid #D8CDB6;font-size:1rem}
+  .item{border:1.5px solid #E7D9B8;border-radius:14px;padding:1rem 1.1rem;margin:1rem 0;background:#FFFEF9}
+  .item img{width:140px;height:105px;object-fit:cover;border-radius:10px;background:#EFE7D8}
+  .item .row{display:flex;gap:1rem;align-items:flex-start;flex-wrap:wrap}
+  .item label{margin-top:.6rem}
+  footer{max-width:720px;margin:1.2rem auto 0;text-align:center;color:#6B6250;font-size:.88rem}
+  footer a{color:#A97F3D}
